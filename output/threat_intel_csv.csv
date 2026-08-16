@@ -1,4 +1,7 @@
 value,type,desc,source,date,criticality_level,connectiontype,quality_score,false_positive_risk,flags
+101-mobil-bugune-ozel-indirim-sadece-online-alisveris-tr.extramarket.online,domain,PH,IH,2026-08-16T05:15:34.699244,4,PH,100.0000,low,long_domain|many_hyphens
+gugoahahsadwasdas923sad.click,domain,PH,IH,2026-08-16T02:31:42.710387,4,PH,100.0000,low,
+efsane-lndirim-havasi-kapinda.com,domain,PH,IH,2026-08-16T00:45:26.717477,4,PH,100.0000,low,
 haberler2373432.shop,domain,PH,IH,2026-08-15T21:09:38.476386,4,PH,100.0000,low,
 halklimit.lol,domain,PH,IH,2026-08-15T19:32:17.928253,4,PH,100.0000,low,
 iyte-utms.xyz,domain,PH,IH,2026-08-15T18:48:42.603811,4,PH,100.0000,low,
@@ -458436,8 +458439,6 @@ bireyselisbankim.com,domain,BP,IH,2018-01-02T11:55:09,1,OT,100.0000,low,
 onlinegiriis.com,domain,BP,IH,2018-01-02T11:55:09,1,OT,100.0000,low,
 yeniyilinfirsati.com,domain,BP,IH,2018-01-02T11:55:09,1,OT,100.0000,low,
 iziraatbonus.com,domain,BP,IH,2018-01-02T11:55:09,1,OT,100.0000,low,
-yilbasicekilisimiz1.com,domain,BP,IH,2018-01-02T11:55:09,1,OT,100.0000,low,
-ziraat--bank.com,domain,BP,IH,2018-01-02T11:55:09,1,OT,100.0000,low,
 85.11.167.109,ip,MI,SB,2026-08-14T08:12:06.254388,8,OT,98.0000,low,ip_in_domain|numeric_subdomain
 186.96.158.180,ip,CA,SB,2026-08-14T08:07:57.503320,8,OT,98.0000,low,ip_in_domain|numeric_subdomain
 14.49.163.100,ip,CA,SB,2026-08-14T08:07:57.503320,8,OT,98.0000,low,ip_in_domain|numeric_subdomain
