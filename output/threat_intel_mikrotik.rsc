@@ -1,6 +1,10 @@
 # TC-SGB Threat Intelligence — MikroTik address-list
 # Import with: /import file-name=threat_intel.rsc
 
+/ip dns static add name=haberler2373432.shop address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=halklimit.lol address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=iyte-utms.xyz address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=mhkasdmk3474578f.com address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=batuhancicekcilik.com.tr address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=182-webs.biz address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=kgmgovhelp.cc address=0.0.0.0 comment="SGB-Intel"
@@ -458436,11 +458440,6 @@
 /ip dns static add name=iziraatbonus.com address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=yilbasicekilisimiz1.com address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=ziraat--bank.com address=0.0.0.0 comment="SGB-Intel"
-/ip dns static add name=yilbasinda-garantiden.gq address=0.0.0.0 comment="SGB-Intel"
-/ip dns static add name=ziratim-cebimde.com address=0.0.0.0 comment="SGB-Intel"
-/ip dns static add name=bireysel-ziraattim.com address=0.0.0.0 comment="SGB-Intel"
-/ip dns static add name=halkbankmobilbireyselsube.com address=0.0.0.0 comment="SGB-Intel"
-/ip dns static add name=ziraatbankyeniyilda.com address=0.0.0.0 comment="SGB-Intel"
 /ip firewall address-list add list=threat_intel address=85.11.167.109 comment="SGB-Intel"
 /ip firewall address-list add list=threat_intel address=186.96.158.180 comment="SGB-Intel"
 /ip firewall address-list add list=threat_intel address=14.49.163.100 comment="SGB-Intel"
