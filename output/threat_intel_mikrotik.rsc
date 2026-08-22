@@ -1,6 +1,13 @@
 # TC-SGB Threat Intelligence — MikroTik address-list
 # Import with: /import file-name=threat_intel.rsc
 
+/ip dns static add name=bsbvrrrsonfffrstlrkmpnyaa147859.info address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=ceptesoklarile.online address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=ezgateway.net address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=katlburdaherkesmerkez4.click address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=demo.axxel1.com address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=haberler14534925.shop address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=ile-guvenlice-tamamlama.com address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=passiligbasvurun.com address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=toplukonut2026-toki2026.vercel.app address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=promsyongunleriagstos.giize.com address=0.0.0.0 comment="SGB-Intel"
