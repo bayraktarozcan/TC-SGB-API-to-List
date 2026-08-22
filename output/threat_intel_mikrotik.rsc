@@ -1,6 +1,21 @@
 # TC-SGB Threat Intelligence — MikroTik address-list
 # Import with: /import file-name=threat_intel.rsc
 
+/ip dns static add name=iwasdevastated.vip address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=pttavm-kilometrsorgu.web.app address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=ptt-hgs-odeme.xyz address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=pttavm-kmsorgulayin.web.app address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=pttavm.online address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=mwcspraseves.duckdns.org address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=hanibalborcha.duckdns.org address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=pttavmkmbilgi.com address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=pttavmkmdogrulama.com address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=asncxbyaaasdanala.65735677234232.sbs address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=kuveyturkk.site address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=gugogahasdagss823sadasdw.click address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=mhlem.com address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=kurumtr.org address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=ceptetebeva.my-homeip.de address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=bsbvrrrsonfffrstlrkmpnyaa147859.info address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=ceptesoklarile.online address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=ezgateway.net address=0.0.0.0 comment="SGB-Intel"
