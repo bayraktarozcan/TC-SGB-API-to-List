@@ -1,4 +1,10 @@
 value,type,desc,source,date,criticality_level,connectiontype,quality_score,false_positive_risk,flags
+haberler1278945.shop,domain,PH,IH,2026-08-22T23:33:40.314172,4,PH,100.0000,low,
+haber-turkey12721.shop,domain,PH,IH,2026-08-22T22:07:17.490140,4,PH,100.0000,low,
+6773345577.xyz,domain,PH,IH,2026-08-22T20:29:51.424457,4,PH,100.0000,low,numeric_subdomain
+daresude-roledepo.lol,domain,PH,IH,2026-08-22T20:11:22.023308,4,PH,100.0000,low,
+karacatrs.homes,domain,PH,IH,2026-08-22T20:01:52.341506,4,PH,100.0000,low,
+haftanin1o1flrsatlari.com,domain,PH,IH,2026-08-22T20:01:06.201896,4,PH,100.0000,low,
 paribu-sponsorlu-cekils.online,domain,PH,IH,2026-08-22T17:52:12.264509,4,PH,100.0000,low,
 meltemdnsmnzlikz.com,domain,PH,IH,2026-08-22T17:51:52.843398,4,PH,100.0000,low,
 sarcmqyerehqberiniqz.blogspot.com,domain,PH,IH,2026-08-22T17:51:26.178805,4,PH,100.0000,low,
@@ -478654,9 +478660,3 @@ https://adw-portfolio.com/wp-admin/db_template.php,url,MU,US,2018-02-16T09:52:52
 https://adw-portfolio.com/wp-includes/db_template.php,url,MU,US,2018-02-16T09:52:52,1,OT,100.0000,low,
 https://adw-portfolio.com//db_template.php,url,MU,US,2018-02-16T09:52:52,1,OT,100.0000,low,
 https://advocatetn.com/font-awesome/db_template.php,url,MU,US,2018-02-16T09:52:52,1,OT,100.0000,low,
-https://advertiseyourcompany.org/admin/db_template.php,url,MU,US,2018-02-16T09:52:52,1,OT,100.0000,low,
-https://advertiseyourcompany.org/html/db_template.php,url,MU,US,2018-02-16T09:52:52,1,OT,100.0000,low,
-https://advertiseyourcompany.org//db_template.php,url,MU,US,2018-02-16T09:52:52,1,OT,100.0000,low,
-https://advertchina.com/wp-admin/db_template.php,url,MU,US,2018-02-16T09:52:52,1,OT,100.0000,low,
-https://advertchina.com/wp-includes/db_template.php,url,MU,US,2018-02-16T09:52:52,1,OT,100.0000,low,
-https://advertchina.com//db_template.php,url,MU,US,2018-02-16T09:52:52,1,OT,100.0000,low,
