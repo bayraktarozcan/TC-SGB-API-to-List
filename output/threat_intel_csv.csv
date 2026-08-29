@@ -1,4 +1,12 @@
 value,type,desc,source,date,criticality_level,connectiontype,quality_score,false_positive_risk,flags
+birimsorgu.org,domain,PH,IH,2026-08-29T01:28:21.235427,4,PH,100.0000,low,
+mobile-digital.shop,domain,PH,IH,2026-08-29T01:27:43.901957,4,PH,100.0000,low,
+web.evsahibibasvuru.com,domain,BP,SB,2026-08-29T00:32:26.077550,4,PH,100.0000,low,
+s0kmlarket.shop,domain,BP,SB,2026-08-28T22:02:30.115894,4,PH,100.0000,low,
+sizlericinbsu.duckdns.org,domain,BP,SB,2026-08-28T22:02:26.586170,4,PH,100.0000,low,
+mobilsepet-tr.online,domain,BP,SB,2026-08-28T22:02:22.718170,4,PH,100.0000,low,
+sewap426322plus.shop,domain,PH,IH,2026-08-28T21:57:58.768481,4,PH,100.0000,low,
+otokocrentecar.com,domain,PH,IH,2026-08-28T21:55:42.155245,4,PH,100.0000,low,
 beklemeynhalledins.duckdns.org,domain,PH,IH,2026-08-28T21:18:18.436489,4,PH,100.0000,low,
 promsyngunlerndyzbiz.sbs,domain,PH,IH,2026-08-28T21:07:57.915703,4,PH,100.0000,low,
 dijitalweb-basvurlarim.sbs,domain,PH,IH,2026-08-28T20:57:34.660137,4,PH,100.0000,low,
@@ -467508,14 +467516,6 @@ turktelekomonline.org,domain,MD,IH,2015-02-18T16:06:41,1,OT,100.0000,low,
 turktelekomonline.info,domain,MD,IH,2015-02-18T16:06:28,1,OT,100.0000,low,
 turktelekom24.org,domain,MD,IH,2015-02-18T16:06:01,1,OT,100.0000,low,
 turktelekom24.net,domain,MD,IH,2015-02-18T16:05:33,1,OT,100.0000,low,
-supergoodstart.ru,domain,MD,SO,2015-02-10T17:38:48,1,OT,100.0000,low,
-turktelekomonline.net,domain,MD,SO,2015-02-10T17:38:40,1,OT,100.0000,low,
-turktelekomfatura.info,domain,MD,SO,2014-12-17T08:23:42,1,OT,100.0000,low,
-screenshot-pro.com,domain,MD,RS,2014-12-17T08:23:29,1,OT,100.0000,low,
-dota2.bz,domain,MD,RS,2014-12-17T08:23:20,1,OT,100.0000,low,
-botsworkingnets.net,domain,MD,RS,2014-12-17T08:23:10,1,OT,100.0000,low,
-wjetphp.com,domain,MD,IH,2014-12-17T08:22:45,1,OT,100.0000,low,
-qrz.uni.me,domain,MD,IH,2014-12-17T08:22:36,1,OT,100.0000,low,
 45.158.196.184,ip,MC,SB,2026-08-28T17:26:42.821816,8,OT,98.0000,low,ip_in_domain|numeric_subdomain
 45.158.196.23,ip,MC,SB,2026-08-28T17:26:42.821816,8,OT,98.0000,low,ip_in_domain|numeric_subdomain
 80.78.19.11,ip,CA,SB,2026-08-28T15:43:42.929017,4,OT,100.0000,low,ip_in_domain|numeric_subdomain
