@@ -1,4 +1,9 @@
 value,type,desc,source,date,criticality_level,connectiontype,quality_score,false_positive_risk,flags
+tr-alisveris-e-islemlerim.online,domain,BP,SB,2026-09-01T01:57:22.949555,4,PH,100.0000,low,
+galevino-torusemi.lol,domain,PH,IH,2026-09-01T01:56:18.478376,4,PH,100.0000,low,
+sahibinden-getilan.tr-alisveris-e-islemlerim.online,domain,PH,IH,2026-09-01T01:54:58.109777,4,PH,100.0000,low,long_domain
+ponedari-sumafelo.lol,domain,PH,IH,2026-08-31T22:33:43.520347,4,PH,100.0000,low,
+gece-izeltass.dnsup.net,domain,PH,IH,2026-08-31T22:32:27.109419,4,PH,100.0000,low,
 aracmuayenehizmettlerinn.com,domain,BP,SB,2026-08-31T21:27:23.803008,4,PH,100.0000,low,
 rafaelbabax.shop,domain,PH,IH,2026-08-31T21:25:11.342180,4,PH,100.0000,low,
 haberler1256236.shop,domain,PH,IH,2026-08-31T20:57:35.429548,4,PH,100.0000,low,
@@ -467575,11 +467580,6 @@ shcserv.com,domain,MD,SO,2016-12-20T23:57:20,1,OT,100.0000,low,
 assortmentba.bid,domain,MD,SO,2016-12-20T23:40:48,1,OT,100.0000,low,
 vsopgoodj.top,domain,MD,SO,2016-12-20T23:40:30,1,OT,100.0000,low,
 jetonlyseath.top,domain,MD,SO,2016-12-20T23:40:09,1,OT,100.0000,low,
-restomerav.top,domain,MD,SO,2016-12-20T23:39:45,1,OT,100.0000,low,
-springfile.org,domain,MD,SO,2016-12-20T22:36:15,1,OT,100.0000,low,
-akbank-direct.com,domain,BP,SO,2016-12-20T13:03:18,1,OT,100.0000,low,
-webmaster-service3290.tripod.com,domain,BP,SO,2016-12-20T12:59:43,1,OT,100.0000,low,
-nato-mail.com,domain,BP,SO,2016-12-20T12:59:43,1,OT,100.0000,low,
 185.155.99.161,ip,MC,SB,2026-08-31T13:14:14.866360,8,MF,98.0000,low,ip_in_domain|numeric_subdomain
 80.66.72.215,ip,MC,SB,2026-08-31T13:14:14.866360,8,MF,98.0000,low,ip_in_domain|numeric_subdomain
 103.45.66.18,ip,MC,SB,2026-08-31T13:08:27.602546,8,MF,98.0000,low,ip_in_domain|numeric_subdomain

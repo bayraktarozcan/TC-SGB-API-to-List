@@ -1,6 +1,11 @@
 # TC-SGB Threat Intelligence — MikroTik address-list
 # Import with: /import file-name=threat_intel.rsc
 
+/ip dns static add name=tr-alisveris-e-islemlerim.online address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=galevino-torusemi.lol address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=sahibinden-getilan.tr-alisveris-e-islemlerim.online address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=ponedari-sumafelo.lol address=0.0.0.0 comment="SGB-Intel"
+/ip dns static add name=gece-izeltass.dnsup.net address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=aracmuayenehizmettlerinn.com address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=rafaelbabax.shop address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=haberler1256236.shop address=0.0.0.0 comment="SGB-Intel"
@@ -467577,11 +467582,6 @@
 /ip dns static add name=assortmentba.bid address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=vsopgoodj.top address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=jetonlyseath.top address=0.0.0.0 comment="SGB-Intel"
-/ip dns static add name=restomerav.top address=0.0.0.0 comment="SGB-Intel"
-/ip dns static add name=springfile.org address=0.0.0.0 comment="SGB-Intel"
-/ip dns static add name=akbank-direct.com address=0.0.0.0 comment="SGB-Intel"
-/ip dns static add name=webmaster-service3290.tripod.com address=0.0.0.0 comment="SGB-Intel"
-/ip dns static add name=nato-mail.com address=0.0.0.0 comment="SGB-Intel"
 /ip firewall address-list add list=threat_intel address=185.155.99.161 comment="SGB-Intel"
 /ip firewall address-list add list=threat_intel address=80.66.72.215 comment="SGB-Intel"
 /ip firewall address-list add list=threat_intel address=103.45.66.18 comment="SGB-Intel"
