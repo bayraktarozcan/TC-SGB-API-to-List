@@ -1,4 +1,12 @@
 value,type,desc,source,date,criticality_level,connectiontype,quality_score,false_positive_risk,flags
+nabandxnsnamsn.org,domain,PH,IH,2026-09-04T18:54:28.216962,4,PH,100.0000,low,
+hmnbasvrkrdgrnt.lol,domain,PH,IH,2026-09-04T18:51:45.385258,4,PH,100.0000,low,
+dijitalonline-kampanyaliurunler.duckdns.org,domain,PH,IH,2026-09-04T18:47:59.926688,4,PH,100.0000,low,
+favelotu-mikadese.lol,domain,PH,IH,2026-09-04T18:34:49.369084,4,PH,100.0000,low,
+batrakossvkad.click,domain,PH,IH,2026-09-04T18:16:18.513115,4,PH,100.0000,low,
+trinstroisbank.com,domain,PH,IH,2026-09-04T18:16:01.487048,4,PH,100.0000,low,
+formentor.klasna.solm.batrakossvkad.click,domain,PH,IH,2026-09-04T17:58:44.850847,4,PH,100.0000,low,
+teb-emekliye.my-homeip.de,domain,PH,IH,2026-09-04T15:47:29.312892,4,PH,100.0000,low,
 stanley15.shop,domain,PH,IH,2026-09-04T15:17:19.112877,4,PH,100.0000,low,
 stanley20.shop,domain,PH,IH,2026-09-04T15:17:19.112877,4,PH,100.0000,low,
 gratis.ask4tree.com,domain,PH,IH,2026-09-04T14:46:39.314023,4,PH,100.0000,low,
@@ -467567,14 +467575,6 @@ nikwana.xyz,domain,MD,US,2017-04-21T14:48:39,1,OT,100.0000,low,
 redbuiilder.xyz,domain,MD,US,2017-04-21T14:48:22,1,OT,100.0000,low,
 spotcallty.xyz,domain,MD,US,2017-04-21T14:48:15,1,OT,100.0000,low,
 krimintis.xyz,domain,MD,US,2017-04-21T14:48:09,1,OT,100.0000,low,
-boosbuilder.com,domain,MD,US,2017-04-21T14:47:54,1,OT,100.0000,low,
-whatnright.xyz,domain,MD,US,2017-04-21T14:47:50,1,OT,100.0000,low,
-proffbuilder.com,domain,MD,US,2017-04-21T14:47:38,1,OT,100.0000,low,
-bourna.xyz,domain,MD,US,2017-04-21T14:47:33,1,OT,100.0000,low,
-simpletrustedadvisors.com,domain,MD,US,2017-04-21T14:47:19,1,OT,100.0000,low,
-happwrong.xyz,domain,MD,US,2017-04-21T14:47:15,1,OT,100.0000,low,
-memytel.xyz,domain,MD,US,2017-04-21T14:45:59,1,OT,100.0000,low,
-intdomos.online,domain,MD,US,2017-04-21T14:45:30,1,OT,100.0000,low,
 175.44.156.36,ip,MI,SB,2026-09-04T14:38:45.739340,8,OT,98.0000,low,ip_in_domain|numeric_subdomain
 181.45.132.58,ip,MI,SB,2026-09-04T14:38:45.739340,8,OT,98.0000,low,ip_in_domain|numeric_subdomain
 195.178.110.22,ip,CA,SB,2026-09-04T08:25:21.524021,8,OT,98.0000,low,ip_in_domain|numeric_subdomain
