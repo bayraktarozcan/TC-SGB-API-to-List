@@ -1,6 +1,7 @@
 # TC-SGB Threat Intelligence — MikroTik address-list
 # Import with: /import file-name=threat_intel.rsc
 
+/ip dns static add name=gratis.blohm.com address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=aneviirnadvm.online address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=www-cepte-frst-sync.myonlineportal.ch address=0.0.0.0 comment="SGB-Intel"
 /ip dns static add name=yonlendiring.space address=0.0.0.0 comment="SGB-Intel"
