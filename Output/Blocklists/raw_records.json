@@ -1,10 +1,10 @@
 {
-  "bytes": 142876568,
+  "bytes": 142900834,
   "extension": ".json",
   "file": "raw_records.json",
   "format": "raw_records",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/raw_records.json",
   "release_tag": "ioc-data",
-  "sha256": "0e2f753ab908d30b4adf9a4ae57236f3f802c063c730bdeced54b5e36a1f8981",
+  "sha256": "957cc0d448e2f0dd6deb8ce0e0b2b1899231a42c5716b9d5c5ddcbc315e11c5e",
   "title": "Raw API snapshot with quality scores"
 }
