@@ -1,84 +1,84 @@
 {
   "formats": {
     "raw_records.json": {
-      "bytes": 143402433,
-      "sha256": "cd166028f302961cd2b1dce40e4b026c6c853d660f0bfb29e6d1209d79a7d801"
+      "bytes": 143442131,
+      "sha256": "8903e4c36363b6b2d9abe8f9d7840de167dfd39ef5ef13a3f923376bed7229f3"
     },
     "threat_intel_adguard.txt": {
-      "bytes": 12719907,
-      "sha256": "7ec363e45cd579e7ea9a8eeb54f8941db66ae728b080624232be0d9a70230a9c"
+      "bytes": 12723985,
+      "sha256": "756c7be6a9af243b02ac4c2057335cdd0f6db0e5bb3fe03a3932a24ed57c30be"
     },
     "threat_intel_crowdsec.json": {
       "bytes": 2173497,
       "sha256": "5e0dffb4cca096dff19553c92a1b043c78f86301513083ed3ba3315fcff7945f"
     },
     "threat_intel_csv.csv": {
-      "bytes": 41703038,
-      "sha256": "ed933b4ab31cf7c6f87a9f43851efd9adb63751040d960ac46bfca0f71fbe663"
+      "bytes": 41715140,
+      "sha256": "10e78ecff1744f03fd15e8795f14abac00378c3ade6aa951ea565bbd2939839e"
     },
     "threat_intel_dnsmasq.conf": {
-      "bytes": 19141190,
-      "sha256": "d40a08c313415d6da33c00533df7c53d6d670144f7487afa2ac154e84cf3d349"
+      "bytes": 19147186,
+      "sha256": "322eec77eaea64050b9c0bfac0b06e1bc4b4bc66cd0d7c4f4726a2c1667ff348"
     },
     "threat_intel_ipset.ipset": {
       "bytes": 533768,
       "sha256": "4ab8148e7038d53487b021827d808fd1fd087def2a60fc29b307e423900f51fe"
     },
     "threat_intel_json.json": {
-      "bytes": 144147326,
-      "sha256": "a952f096b0d3cf6b97c51c629e3166f92fb42d0175384e75bea6e4b371d84d91"
+      "bytes": 144187147,
+      "sha256": "c74744c9d1412c1c83442ec6c455c09eff1b2b335850e5d853a88af127ee70cb"
     },
     "threat_intel_mikrotik.rsc": {
-      "bytes": 41498294,
-      "sha256": "c90f0dfb8077d94cab1f7eaef5b937c11df98f5c213d480bfb44bb0d39d6650d"
+      "bytes": 41510181,
+      "sha256": "618e9e1c5f3b4fa4ec11c8662807b2e57bb98dda060c6e662c3fbe52855c00fc"
     },
     "threat_intel_nextdns.txt": {
-      "bytes": 10911796,
-      "sha256": "8c5788b3d472ff5649b5641ebcfa7953632d9e5902d8ef3254642f1ca1ba0a1b"
+      "bytes": 10915463,
+      "sha256": "fb27deb21cd79eb75497fc97ab685e8df0d8ee6e03101dfd3b29bc4b4449a8da"
     },
     "threat_intel_nftables.nft": {
       "bytes": 465657,
       "sha256": "905c40871e3d13cef9ef053abbcbaffc19ad77c008d2bdc64d26abecfb21b3f3"
     },
     "threat_intel_pihole.txt": {
-      "bytes": 14784506,
-      "sha256": "dc634a9ba881180fa4e88013c735c3d16e87ab1fb946b257310f487fb1b3d954"
+      "bytes": 14789269,
+      "sha256": "b52107561016d5a959acc4e09b89e5c8ee0b168c5a3db568912517995f9f987b"
     },
     "threat_intel_rpz.zone": {
-      "bytes": 14784669,
-      "sha256": "e3afd8d5bc1526bc51cf3bb370ef3c4afc3b2ac7d0c6ebed54df775a9fe4e313"
+      "bytes": 14789432,
+      "sha256": "df0017e5562e37100d71c15f934a1f5c02e5bf8094662a55d37be683f85fbdcf"
     },
     "threat_intel_sqlite.db": {
-      "bytes": 107167744,
-      "sha256": "f78770baf4ccc59c24d27ff7a4f326a1b052edbaa21d407c52ce2aaea708e0b6"
+      "bytes": 107044864,
+      "sha256": "52e3f18b3e5cbf423219306792325b2d670064e213d700c5f679fb2f68e3e73c"
     },
     "threat_intel_suricata.json": {
-      "bytes": 224913522,
-      "sha256": "97d485a62811a421d36f4c2c6f41870eed07a77f26f346096e18b59bf9af3943"
+      "bytes": 224975140,
+      "sha256": "a1b0a8d42c1a0cbf4e6a232df16519b7c295713f150ba1df260a4a42d785fd02"
     },
     "threat_intel_suricata.rules": {
       "bytes": 498,
       "sha256": "707421a8d64dbb85e09fde4dfb3821f0b36bde691f9d19acb37b37ec46cf41e3"
     },
     "threat_intel_suricata_domains.lst": {
-      "bytes": 15687850,
-      "sha256": "70086921af972e6adb365a324e5d850059cae539a66b2a9218b7c927a1352a70"
+      "bytes": 15693035,
+      "sha256": "e6e6b466373deb47970864239dd41deb150b10cbb88ae531904aaf0d362f6bff"
     },
     "threat_intel_suricata_ips.lst": {
       "bytes": 243012,
       "sha256": "3b4be486f6b24f22038f1f6deca53577089f0e15028ee9cf55e00e0a64fd02ea"
     },
     "threat_intel_technitium.zone": {
-      "bytes": 17689356,
-      "sha256": "3743331a8788c2c38ba9fee767d57be68e6faeb11a88ac44c7f557a96affd786"
+      "bytes": 17694941,
+      "sha256": "4f327daf610114cdbba2648ac9ea0177f758d7beb069886f21f3eca7db62cf8f"
     },
     "threat_intel_unbound.conf": {
-      "bytes": 25434312,
-      "sha256": "3a52ac5e66b2d99104d0a693c03ed2bde611eded53245873bae3ef73d791e698"
+      "bytes": 25442089,
+      "sha256": "1eb00f74ce9d96c03f4516c12f37c6703d3e5f1db1ea7dc627819eb941e04919"
     },
     "threat_intel_yaml.yaml": {
-      "bytes": 108227017,
-      "sha256": "b8c68fdac72d8140af2da8fe71db4a54cb984fdf73b71e81be6490ffde03efde"
+      "bytes": 108257092,
+      "sha256": "fd9949e67008d98107a9e413bde4dc238910da93b2786fb852972a3c7322b99c"
     }
   }
 }
