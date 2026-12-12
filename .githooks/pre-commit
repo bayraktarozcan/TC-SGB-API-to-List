@@ -1,0 +1,12 @@
+#!/bin/sh
+# Tracked pre-commit gate. Install with: python Scripts/install_hooks.py
+set -eu
+
+if ! command -v gitleaks >/dev/null 2>&1; then
+    echo 'pre-commit: gitleaks not found; refusing to commit' >&2
+    exit 1
+fi
+
+printf '%s\n' 'pre-commit: gitleaks staged scan'
+gitleaks git --staged --redact=100 --exit-code 1 .
+printf '%s\n' 'pre-commit: passed'
