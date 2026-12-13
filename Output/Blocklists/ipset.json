@@ -1,10 +1,10 @@
 {
-  "bytes": 590865,
+  "bytes": 590960,
   "extension": ".ipset",
   "file": "threat_intel_ipset.ipset",
   "format": "ipset",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_ipset.ipset",
   "release_tag": "ioc-data",
-  "sha256": "96a231d65255b4c62f28f9b040ad08860062915a06a134c297c68d409cb77b8f",
+  "sha256": "6f047714d0703e8b602d826c6a2fb99112dc9d9644f605b197396410e1f4ab20",
   "title": "ipset list"
 }
