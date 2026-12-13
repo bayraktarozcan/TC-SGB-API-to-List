@@ -1,10 +1,10 @@
 {
-  "bytes": 17734756,
+  "bytes": 17742145,
   "extension": ".zone",
   "file": "threat_intel_technitium.zone",
   "format": "technitium",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_technitium.zone",
   "release_tag": "ioc-data",
-  "sha256": "0b0ecd6d76aa5a26ade32343ebdbf9016470fa412a5f8869e10b208879557174",
+  "sha256": "9f74dd9e23a6ae645a53fab0a5e754a2808cb297d40a0d3fc3d3a2d44f09487e",
   "title": "Technitium DNS server zone file"
 }
