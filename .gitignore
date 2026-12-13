@@ -106,8 +106,8 @@ logs/
 Output/
 Test-output/
 
-# Scratch space (named once in the AGENTS.md project layer; cleared at task end)
-/Scratch/
+# Agent-Scratch space (named once in the AGENTS.md project layer; cleared at task end)
+/Agent-Scratch/
 
 # Runtime data cache
 Data/*.json

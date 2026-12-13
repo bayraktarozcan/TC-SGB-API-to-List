@@ -113,7 +113,7 @@ class TestIgnoreCompliance:
         assert idx_reinclude > idx_pattern, "re-include must follow the pattern it narrows"
 
     def test_scratch_pattern_present(self):
-        assert "/Scratch/" in _read(".gitignore").splitlines()
+        assert "/Agent-Scratch/" in _read(".gitignore").splitlines()
 
     def test_no_markers_in_tracked_tree(self):
         found = [
@@ -165,6 +165,7 @@ class TestRenameGuards:
         (("example", "s/"), "Examples/"),
         (("schem", "a/"), "Schema/"),
         (("blocklist", "s/"), "Blocklists/"),
+        (("Scratc", "h/"), "Agent-Scratch/"),
         (("_Sidebar", ".md"), "Sidebar.md"),
         (("_Footer", ".md"), "Footer.md"),
     ]

@@ -161,7 +161,7 @@ Exemptions (each with its reason):
 
 ## Hidden Layers
 
-- Scratch directory (named once, here): `/Scratch/` (pattern in `.gitignore`;
+- Scratch directory (named once, here): `/Agent-Scratch/` (pattern in `.gitignore`;
   cleared at task end, recreated on demand, never committed).
 - `.venv/`, `Output/`, and tool caches are exempt build output: no markers, no
   tests over them beyond the repo-convention guards.
@@ -879,4 +879,4 @@ Runtimes use the current LTS line (Node.js LTS, .NET LTS); build output goes thr
 - `.git/` is the **internal Git repository structure**, not a project config file.
 
 **Guiding rule:** "It looks special" does not mean "It is a standard special file." The meaning of any file is determined by the software that reads and interprets it.
-<!-- mirror-sync: sync-sha=705c882a00ce4c7ae0c9a57697447c6b033ed2f8 -->
+<!-- mirror-sync: sync-sha=655a80707ff97147d4a6101a7e252a17c3127ba9 -->
