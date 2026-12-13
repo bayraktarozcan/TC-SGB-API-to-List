@@ -121,6 +121,17 @@ secret-scan:
     - tar xzf /tmp/gitleaks.tar.gz -C /tmp gitleaks
     - /tmp/gitleaks detect --source . -v
 
+ggshield-scan:
+  stage: security
+  needs: []
+  rules:
+    - if: $GITGUARDIAN_API_KEY
+    - when: never
+  script:
+    - apt-get update && apt-get install -y --no-install-recommends git && rm -rf /var/lib/apt/lists/*
+    - python -m pip install --quiet ggshield
+    - ggshield secret scan ci
+
 # Full-history blob scan. Enable weekly via a GitLab schedule with the
 # MOJIBAKE_DEEP="true" variable (schedule pipelines are allowed above).
 deep-mojibake:

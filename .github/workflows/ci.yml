@@ -191,6 +191,34 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITLEAKS_ENABLE_COMMENTS: "false"
 
+  ggshield-scan:
+    name: GitGuardian Scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@main
+        with:
+          fetch-depth: 0
+
+      - name: Check for GitGuardian API key
+        id: ggkey
+        env:
+          GITGUARDIAN_API_KEY: ${{ secrets.GITGUARDIAN_API_KEY }}
+        run: |
+          if [ -n "$GITGUARDIAN_API_KEY" ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::GITGUARDIAN_API_KEY not defined; GitGuardian scan skipped"
+          fi
+
+      - name: GitGuardian secret scan
+        if: steps.ggkey.outputs.present == 'true'
+        env:
+          GITGUARDIAN_API_KEY: ${{ secrets.GITGUARDIAN_API_KEY }}
+        run: |
+          python -m pip install --quiet ggshield
+          ggshield secret scan ci
+
   build:
     name: Build - Python ${{ matrix.python-version }}
     runs-on: ubuntu-latest
