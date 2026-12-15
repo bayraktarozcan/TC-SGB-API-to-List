@@ -1,10 +1,10 @@
 {
-  "bytes": 145172815,
+  "bytes": 145248996,
   "extension": ".json",
   "file": "threat_intel_json.json",
   "format": "json",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_json.json",
   "release_tag": "ioc-data",
-  "sha256": "9e294cf22557827551df7d3b8bc7cd9dcda3b2d82def34e201c79f186ca07319",
+  "sha256": "5338033f7366fc54f9ce11e86167275bb26e19e322e18145f1858e7a22c625a5",
   "title": "JSON array of all IoCs"
 }
