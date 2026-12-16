@@ -1,10 +1,10 @@
 {
-  "bytes": 14838969,
+  "bytes": 14843351,
   "extension": ".zone",
   "file": "threat_intel_rpz.zone",
   "format": "rpz",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_rpz.zone",
   "release_tag": "ioc-data",
-  "sha256": "5b0b8dc84568ade7ba846d39ea74ed4cd262091e9c61ec62c5054ac138944b81",
+  "sha256": "e787c68e481680d4ef21e9b656a4034151113a7f0d1311bc219a869f83b7d346",
   "title": "RPZ response policy zone file"
 }
