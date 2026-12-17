@@ -1,10 +1,10 @@
 {
-  "bytes": 107470848,
+  "bytes": 107986944,
   "extension": ".db",
   "file": "threat_intel_sqlite.db",
   "format": "sqlite",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_sqlite.db",
   "release_tag": "ioc-data",
-  "sha256": "5dc8946ca878dd64f8dfca282ee28755b1e20be884e87e81ca51043361e0061d",
+  "sha256": "71996eeeef264b825baed471c825fff47eeda3113595c07b2617cad467a4156e",
   "title": "SQLite database of all IoCs"
 }
