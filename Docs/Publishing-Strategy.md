@@ -100,7 +100,7 @@ same policy before promoting one, so a held host never becomes a wholesale rule.
 
 ```
 1. Developer pushes tag
-   git tag -a v1.1.0 -m "Release v1.1.0"
+   git tag -s v1.1.0 -m "Release v1.1.0"
    git push origin v1.1.0
 
 2. GitHub Actions triggers release.yaml
@@ -217,7 +217,7 @@ twine upload --repository testpypi dist/*
 twine upload dist/*
 
 # Or use GitHub Actions (recommended)
-git tag -a v1.1.0 -m "Release v1.1.0"
+git tag -s v1.1.0 -m "Release v1.1.0"
 git push origin v1.1.0
 ```
 
@@ -405,7 +405,7 @@ git tag -d v1.1.0
 git push origin :refs/tags/v1.1.0
 
 # Create hotfix release
-git tag -a v1.1.1 -m "Hotfix: critical bug fix"
+git tag -s v1.1.1 -m "Hotfix: critical bug fix"
 git push origin v1.1.1
 ```
 
@@ -537,7 +537,7 @@ makine toptan kurala dönüşmez.
 
 ```
 1. Geliştirici etiketi push eder
-   git tag -a v1.1.0 -m "Release v1.1.0"
+   git tag -s v1.1.0 -m "Release v1.1.0"
    git push origin v1.1.0
 
 2. GitHub Actions release.yaml'yi tetikler
@@ -654,7 +654,7 @@ twine upload --repository testpypi dist/*
 twine upload dist/*
 
 # Veya GitHub Actions kullanın (önerilen)
-git tag -a v1.1.0 -m "Release v1.1.0"
+git tag -s v1.1.0 -m "Release v1.1.0"
 git push origin v1.1.0
 ```
 
@@ -842,7 +842,7 @@ git tag -d v1.1.0
 git push origin :refs/tags/v1.1.0
 
 # Acil düzeltme yayın oluştur
-git tag -a v1.1.1 -m "Hotfix: critical bug fix"
+git tag -s v1.1.1 -m "Hotfix: critical bug fix"
 git push origin v1.1.1
 ```
 

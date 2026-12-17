@@ -187,6 +187,12 @@ Exemptions (each with its reason):
   `ioc-data` release (`mirror-gitlab.yml` plus the `refresh-gitlab-release`
   action rewrite its tag, title, notes, and assets); version releases are
   published on GitHub only.
+- Version tags are signed locally, never in CI: create each `v*` tag as a
+  signed annotated tag (`git tag -s`) on the release machine with the
+  maintainer key, verify it (`git tag -v <tag>`), then push the tag to both
+  hosts and create the GitHub release from it. The private key never enters
+  CI secrets; the rolling `ioc-data` tag stays automation-owned and
+  lightweight on GitLab by design.
 - `filter-lists` branch refreshes on every fetch; release notes are bilingual.
 
 ## Bypasses
@@ -879,4 +885,4 @@ Runtimes use the current LTS line (Node.js LTS, .NET LTS); build output goes thr
 - `.git/` is the **internal Git repository structure**, not a project config file.
 
 **Guiding rule:** "It looks special" does not mean "It is a standard special file." The meaning of any file is determined by the software that reads and interprets it.
-<!-- mirror-sync: sync-sha=655a80707ff97147d4a6101a7e252a17c3127ba9 -->
+<!-- mirror-sync: sync-sha=c5dc760fc0ec58407f67da48a53dea6cc198ae5b -->

@@ -102,7 +102,7 @@ git add -A
 git commit -m "chore: bump version to 1.1.0"
 
 # 5. Create and push tag
-git tag -a v1.1.0 -m "Release v1.1.0: Add Sigma output format"
+git tag -s v1.1.0 -m "Release v1.1.0: Add Sigma output format"
 git push origin v1.1.0
 
 # 6. GitHub Actions automatically:
@@ -342,13 +342,13 @@ and this project uses its declared four-part MAJOR.MINOR.FEATURE.FIX scheme.
 
 ```bash
 # Semantic version tag
-git tag -a v1.1.0 -m "Release v1.1.0"
+git tag -s v1.1.0 -m "Release v1.1.0"
 
 # Pre-release tag
-git tag -a v1.2.0-beta.1 -m "Beta release v1.2.0-beta.1"
+git tag -s v1.2.0-beta.1 -m "Beta release v1.2.0-beta.1"
 
 # Release candidate
-git tag -a v1.2.0-rc.1 -m "Release candidate v1.2.0-rc.1"
+git tag -s v1.2.0-rc.1 -m "Release candidate v1.2.0-rc.1"
 ```
 
 ### Tag Verification
@@ -501,7 +501,7 @@ git add -A
 git commit -m "chore: bump version to 1.1.0"
 
 # 5. Etiket oluşturun ve push edin
-git tag -a v1.1.0 -m "Release v1.1.0: Add Sigma output format"
+git tag -s v1.1.0 -m "Release v1.1.0: Add Sigma output format"
 git push origin v1.1.0
 
 # 6. GitHub Actions otomatik olarak:
@@ -741,13 +741,13 @@ and this project uses its declared four-part MAJOR.MINOR.FEATURE.FIX scheme.
 
 ```bash
 # Anlamsal sürüm etiketi
-git tag -a v1.1.0 -m "Release v1.1.0"
+git tag -s v1.1.0 -m "Release v1.1.0"
 
 # Ön yayın etiketi
-git tag -a v1.2.0-beta.1 -m "Beta release v1.2.0-beta.1"
+git tag -s v1.2.0-beta.1 -m "Beta release v1.2.0-beta.1"
 
 # Aday yayın
-git tag -a v1.2.0-rc.1 -m "Release candidate v1.2.0-rc.1"
+git tag -s v1.2.0-rc.1 -m "Release candidate v1.2.0-rc.1"
 ```
 
 ### Etiket Doğrulama

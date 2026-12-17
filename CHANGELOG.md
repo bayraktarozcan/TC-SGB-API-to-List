@@ -28,6 +28,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 - **CrowdSec export is now a `cscli decisions import` JSON array** instead of nested YAML; the output extension changed from `.yaml` to `.json`.
 - **nftables output is IP-only** — the invalid `dns_name` interval set was removed; domain filtering remains in the dedicated DNS-list formats.
 - **Architecture and data-flow documentation** now describe the four-part version scheme, GitHub/GitLab release mirrors and the sequential lock-guarded fetch instead of PyPI, SemVer and semaphore-based concurrency.
+- **Signed version tags by procedure** — the Releases section of `AGENTS.md` now requires each `v*` tag to be created locally as a signed annotated tag (`git tag -s`), verified with `git tag -v`, and pushed to both hosts before the GitHub release is created from it; the private key never enters CI secrets, and the rolling `ioc-data` tag remains automation-owned. Publishing and Versioning strategy examples use `git tag -s`.
 
 ### Fixed
 
@@ -272,6 +273,7 @@ Biçim, [Keep a Changelog](https://keepachangelog.com/)'a dayanmaktadır.
 - **CrowdSec çıktısı artık `cscli decisions import` JSON dizisi** — iç içe YAML yerine; dosya uzantısı `.yaml`'den `.json`'a değişti.
 - **nftables çıktısı yalnızca IP** — geçersiz `dns_name` aralık kümesi kaldırıldı; alan adı filtreleme özel DNS listesi biçimlerinde kalıyor.
 - **Mimari ve veri akışı belgeleri** — dört parçalı sürüm şemasını, GitHub/GitLab yayın aynalarını ve semaphore tabanlı eşzamanlı çekme yerine sıralı, kilit korumalı çekmeyi anlatıyor.
+- **Usul gereği imzalı sürüm etiketleri** — `AGENTS.md`'nin Releases bölümü artık her `v*` etiketinin yerelde imzalı açıklamalı etiket (`git tag -s`) olarak oluşturulmasını, `git tag -v` ile doğrulanmasını ve GitHub yayını ondan yaratılmadan önce iki hosta itilmesini zorunlu kılıyor; özel anahtar CI sırlarına asla girmez ve yuvarlanan `ioc-data` etiketi otomasyon sahipliğinde kalır. Publishing ve Versioning stratejisi örnekleri `git tag -s` kullanır.
 
 ### Düzeltilen
 
