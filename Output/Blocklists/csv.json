@@ -1,10 +1,10 @@
 {
-  "bytes": 42048728,
+  "bytes": 42064927,
   "extension": ".csv",
   "file": "threat_intel_csv.csv",
   "format": "csv",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_csv.csv",
   "release_tag": "ioc-data",
-  "sha256": "660f76a54cf85f31afcfbf8a831b52bc2ba947a868de24845eb9054d9016ea8a",
+  "sha256": "8cfe38cd5b061bc9bad27fe4796120276b406d45003eb4a8ad82ac50dca9b781",
   "title": "CSV table of all IoCs"
 }
