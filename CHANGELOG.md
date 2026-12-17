@@ -35,6 +35,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 - **Concurrent rate limiting** — `_rate_limit_wait()` now holds an `asyncio.Lock`, so `asyncio.gather` callers cannot issue simultaneous requests.
 - **HTTP 429 backoff** — `Retry-After` is parsed in both delay-seconds and HTTP-date forms and capped at 60 seconds before the existing exponential fallback.
 - **Compatibility gate on CI runners** — `nft -c` is invoked as `sudo -n nft` on GitHub runners because it cannot initialize its netlink cache unprivileged; the Suricata check uses a writable temporary log directory (`-l`).
+- **Leftover scheduled-fetch branches** — native auto-merge merges the PR after `gh pr merge --auto` returns, so `--delete-branch` never ran and `scheduled-fetch-*` branches lingered. The scheduled workflow now deletes the branch right after the merge and sweeps any `scheduled-fetch-*` branch with no open PR.
 
 ## [v0.3.2.2] — 2026-11-21
 
@@ -280,6 +281,7 @@ Biçim, [Keep a Changelog](https://keepachangelog.com/)'a dayanmaktadır.
 - **Eşzamanlı hız sınırlama** — `_rate_limit_wait()` artık `asyncio.Lock` tutuyor; `asyncio.gather` çağrıları aynı anda istek gönderemiyor.
 - **HTTP 429 geri çekilmesi** — `Retry-After` hem saniye hem HTTP-tarih biçiminde ayrıştırılıp 60 saniye ile sınırlandırılıyor, ardından mevcut üstel geri çekilmeye düşülüyor.
 - **Uyumluluk kapısının CI çalıştırması** — `nft -c`, netlink önbelleğini ayrıcalıksız başlatamadığı için GitHub runner'da `sudo -n nft` ile çağrılıyor; Suricata denetimi yazılabilir bir geçici günlük dizini (`-l`) kullanıyor.
+- **Artakalan scheduled-fetch dalları** — yerel auto-merge, birleştirmeyi `gh pr merge --auto` döndükten sonra yaptığından `--delete-branch` hiç çalışmıyor ve `scheduled-fetch-*` dalları kalıyordu. Zamanlanmış iş akışı artık dalı birleşmeden hemen sonra siler ve açık PR'ı olmayan her `scheduled-fetch-*` dalını süpürür.
 
 ## [v0.3.2.2] — 2026-11-21
 
