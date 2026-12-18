@@ -1,10 +1,10 @@
 {
-  "bytes": 271368,
+  "bytes": 272400,
   "extension": ".lst",
   "file": "threat_intel_suricata_ips.lst",
   "format": "suricata_ips",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_suricata_ips.lst",
   "release_tag": "ioc-data",
-  "sha256": "357621ff083b687acdfc4c52f057d8ce9c339285abf3d07c087230bca4bf8ac0",
+  "sha256": "72a9003913cb6945ace994a24486f2a98e4ec14379bb5db2b2e83f3a02a4aad9",
   "title": "Suricata IP dataset"
 }
