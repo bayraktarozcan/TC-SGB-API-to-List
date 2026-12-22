@@ -1,10 +1,10 @@
 {
-  "bytes": 522280,
+  "bytes": 524415,
   "extension": ".nft",
   "file": "threat_intel_nftables.nft",
   "format": "nftables",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_nftables.nft",
   "release_tag": "ioc-data",
-  "sha256": "26befb56e7194141b25c949d21ae3c44d76a11060fd5ff4d0d325fd993037106",
+  "sha256": "a0defd91ced444517f776c3977532f3f66b600c05c200542371f471f8f80e800",
   "title": "nftables IP address sets"
 }
