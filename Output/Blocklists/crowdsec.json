@@ -1,10 +1,10 @@
 {
-  "bytes": 2439620,
+  "bytes": 2449655,
   "extension": ".json",
   "file": "threat_intel_crowdsec.json",
   "format": "crowdsec",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_crowdsec.json",
   "release_tag": "ioc-data",
-  "sha256": "0706ba8c04d74208d595dad07b2ac727a866f1251caee32d2710ef25b4bce33f",
+  "sha256": "22b5fcafe5ce2fad0ab3c0ffcd0e04b172e2b593e12fce56a328d57f0cfbbff9",
   "title": "CrowdSec decisions import (JSON)"
 }
