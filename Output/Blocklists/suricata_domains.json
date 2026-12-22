@@ -1,10 +1,10 @@
 {
-  "bytes": 15789188,
+  "bytes": 15796184,
   "extension": ".lst",
   "file": "threat_intel_suricata_domains.lst",
   "format": "suricata_domains",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_suricata_domains.lst",
   "release_tag": "ioc-data",
-  "sha256": "8f07dc650685cde927f97bf5fe52ce83884e7847b18fd2eec2bf154327112d35",
+  "sha256": "f6f72e831bfba0e279d8128ffe1d04dc3ca03edf2a4cebf03ca3def12c69aa2c",
   "title": "Suricata domain dataset"
 }
