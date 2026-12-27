@@ -1,10 +1,10 @@
 {
-  "bytes": 109709133,
+  "bytes": 109732867,
   "extension": ".yaml",
   "file": "threat_intel_yaml.yaml",
   "format": "yaml",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_yaml.yaml",
   "release_tag": "ioc-data",
-  "sha256": "5d309f5edf22019b65176717324969b28014d339e02336ea7279fb4d83a56372",
+  "sha256": "adfa3f408a068630c1bd90e6edc22f73bcd7fb2036708c1266c40f20f3cb2e18",
   "title": "YAML sequence of all IoCs"
 }
