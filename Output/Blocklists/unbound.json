@@ -1,10 +1,10 @@
 {
-  "bytes": 25653785,
+  "bytes": 25659682,
   "extension": ".conf",
   "file": "threat_intel_unbound.conf",
   "format": "unbound",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_unbound.conf",
   "release_tag": "ioc-data",
-  "sha256": "1cf608806725d04734b95821ebd7fbe3aa0ffb2a2f4186b239b7a6775b1fc9a1",
+  "sha256": "b5e9c339e58467235e4b37d41eb32698e007e6ad58236abdd593244af8142471",
   "title": "Unbound local-zone configuration"
 }

@@ -1,10 +1,10 @@
 {
-  "bytes": 14912569,
+  "bytes": 14916046,
   "extension": ".txt",
   "file": "threat_intel_pihole.txt",
   "format": "pihole",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_pihole.txt",
   "release_tag": "ioc-data",
-  "sha256": "3dbd8f75477ae8bd9dcad7409199759af4854a0cfd24db2b6c2ba5e26f86cc5b",
+  "sha256": "cb8952d02cd539f05c8c40126be2a2e8f4463731c2b0d38afb1d0ea8777adb1d",
   "title": "Pi-hole hosts format"
 }
