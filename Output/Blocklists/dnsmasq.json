@@ -1,10 +1,10 @@
 {
-  "bytes": 19311115,
+  "bytes": 1750435,
   "extension": ".conf",
   "file": "threat_intel_dnsmasq.conf",
   "format": "dnsmasq",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_dnsmasq.conf",
   "release_tag": "ioc-data",
-  "sha256": "2c2732091af841a72794757f2bf1d728dad1b8e4c6bd2bf419c99bdb6a2e773b",
+  "sha256": "1b9bc76d315c22df5d97357f076fe59a1af58c30dac38b346c1bed3423bc281e",
   "title": "dnsmasq configuration"
 }
