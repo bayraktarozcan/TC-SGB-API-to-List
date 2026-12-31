@@ -1,10 +1,10 @@
 {
-  "bytes": 42122820,
+  "bytes": 42144955,
   "extension": ".rsc",
   "file": "threat_intel_mikrotik.rsc",
   "format": "mikrotik",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_mikrotik.rsc",
   "release_tag": "ioc-data",
-  "sha256": "0f250e2f7b149b7191b1de81cded9f46c9367cfdb102bee4c19370de121dcb9f",
+  "sha256": "6cbe9db573f0ca724a9aa9c1fa77f8e3949be26bfc33b9d9b1b9120b6bd6cd4e",
   "title": "MikroTik RouterOS address-list script"
 }
