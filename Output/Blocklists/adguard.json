@@ -1,10 +1,10 @@
 {
-  "bytes": 12894263,
+  "bytes": 12905408,
   "extension": ".txt",
   "file": "threat_intel_adguard.txt",
   "format": "adguard",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_adguard.txt",
   "release_tag": "ioc-data",
-  "sha256": "8cf64ef4e8ca10d6c0f397030d74fce2e288a82c139aa8cbc54c2eeed33ee990",
+  "sha256": "787a6de06ceef4e54cc7ff72014c88f53497ed40ce94e942dc3857f68e63dcd3",
   "title": "AdGuard AdBlock filter list"
 }
