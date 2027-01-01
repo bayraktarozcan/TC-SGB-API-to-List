@@ -1,10 +1,10 @@
 {
-  "bytes": 11027162,
+  "bytes": 11034474,
   "extension": ".txt",
   "file": "threat_intel_nextdns.txt",
   "format": "nextdns",
   "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_nextdns.txt",
   "release_tag": "ioc-data",
-  "sha256": "64b80160135e329eaa095f22a34b45c0ac04cacf7d21ab8b3663e41f152b0f22",
+  "sha256": "2aaa0d04e789cd5e9b08d1ea653730837323c71768a86326e96bec72f7e5f2c3",
   "title": "NextDNS plain domain list"
 }
