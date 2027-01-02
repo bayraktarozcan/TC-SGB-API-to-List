@@ -1,23 +1,23 @@
 {
   "artifacts": [
     {
-      "bytes": 145668075,
+      "bytes": 145685298,
       "extension": ".json",
       "file": "raw_records.json",
       "format": "raw_records",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/raw_records.json",
       "release_tag": "ioc-data",
-      "sha256": "7183955647f4dc5523223b6879d76dea5c113633e0b7dae409f90ffbc41d58b0",
+      "sha256": "9a830b281063bfb582f110aa3ec8cebd0a00335a98c7d6865607460bd39ef74b",
       "title": "Raw API snapshot with quality scores"
     },
     {
-      "bytes": 12905408,
+      "bytes": 12907031,
       "extension": ".txt",
       "file": "threat_intel_adguard.txt",
       "format": "adguard",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_adguard.txt",
       "release_tag": "ioc-data",
-      "sha256": "787a6de06ceef4e54cc7ff72014c88f53497ed40ce94e942dc3857f68e63dcd3",
+      "sha256": "8a7a6ffdbf85965157d953cb9fe4a971ed0eb5b3d175f6e058f40f0935b30627",
       "title": "AdGuard AdBlock filter list"
     },
     {
@@ -31,23 +31,23 @@
       "title": "CrowdSec decisions import (JSON)"
     },
     {
-      "bytes": 42420312,
+      "bytes": 42425389,
       "extension": ".csv",
       "file": "threat_intel_csv.csv",
       "format": "csv",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_csv.csv",
       "release_tag": "ioc-data",
-      "sha256": "6d72be2eef9c996b07047da7584c053a215bba62ef0e589ffe8cb8de9363332a",
+      "sha256": "43853e4f8c979f682b34bc32eed0b82266c1b33f4857e59c01ef2a6097957569",
       "title": "CSV table of all IoCs"
     },
     {
-      "bytes": 19354036,
+      "bytes": 19356499,
       "extension": ".conf",
       "file": "threat_intel_dnsmasq.conf",
       "format": "dnsmasq",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_dnsmasq.conf",
       "release_tag": "ioc-data",
-      "sha256": "71b9796cad9b50cf2c83ac6e7aa522251c80420932bab11c333ab808bdfd1ba2",
+      "sha256": "aa00a78919335406dee81806fecbbcb3746271f03eca318160211b62d40783bc",
       "title": "dnsmasq configuration"
     },
     {
@@ -61,33 +61,33 @@
       "title": "ipset list"
     },
     {
-      "bytes": 146550022,
+      "bytes": 146567187,
       "extension": ".json",
       "file": "threat_intel_json.json",
       "format": "json",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_json.json",
       "release_tag": "ioc-data",
-      "sha256": "783106978de2e886fb05bf64042a7716cc61fe3eeedbc8fe7c4ad1cd4b5f6fd9",
+      "sha256": "348bc8e7446dff912a2f3c82097edd7e0d55cf354428ee67bc1943e8e342c2c1",
       "title": "JSON array of all IoCs"
     },
     {
-      "bytes": 42186800,
+      "bytes": 42191843,
       "extension": ".rsc",
       "file": "threat_intel_mikrotik.rsc",
       "format": "mikrotik",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_mikrotik.rsc",
       "release_tag": "ioc-data",
-      "sha256": "05891d3b98d6921490daba21710c58d800ceaa4f6c97e65f7da97367418f9b9a",
+      "sha256": "07fdf5ae448c5bd448bf5cb7d03466afd4ac4cfc448e3254aae340efbe227457",
       "title": "MikroTik RouterOS address-list script"
     },
     {
-      "bytes": 11034474,
+      "bytes": 11035917,
       "extension": ".txt",
       "file": "threat_intel_nextdns.txt",
       "format": "nextdns",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_nextdns.txt",
       "release_tag": "ioc-data",
-      "sha256": "2aaa0d04e789cd5e9b08d1ea653730837323c71768a86326e96bec72f7e5f2c3",
+      "sha256": "d21a72abd7a14b1e5726635d8abf927e7f5dc51b76b143eac775f29d36d5f1c1",
       "title": "NextDNS plain domain list"
     },
     {
@@ -101,43 +101,43 @@
       "title": "nftables IP address sets"
     },
     {
-      "bytes": 14949616,
+      "bytes": 14951539,
       "extension": ".txt",
       "file": "threat_intel_pihole.txt",
       "format": "pihole",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_pihole.txt",
       "release_tag": "ioc-data",
-      "sha256": "02e8a3ce853066d7bcd96d86b7695491f99bdfc054e41806aa80fc0ad7c7e872",
+      "sha256": "6511dcd735e6c407a2a82139ba93d0715d2990da983b0eff881d95abe04b9961",
       "title": "Pi-hole hosts format"
     },
     {
-      "bytes": 14949779,
+      "bytes": 14951702,
       "extension": ".zone",
       "file": "threat_intel_rpz.zone",
       "format": "rpz",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_rpz.zone",
       "release_tag": "ioc-data",
-      "sha256": "86132dac22d89fa1cbd5f84882f8fa6c01e935082df61ef0a70ecea8439dc8bb",
+      "sha256": "b8cc3e8404b60c1e58719e5458a87baf50dc032e4fed33b611ab282de971f627",
       "title": "RPZ response policy zone file"
     },
     {
-      "bytes": 108802048,
+      "bytes": 108838912,
       "extension": ".db",
       "file": "threat_intel_sqlite.db",
       "format": "sqlite",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_sqlite.db",
       "release_tag": "ioc-data",
-      "sha256": "f4abc12e473cf21be5be2c11a29085be06e0206f31482e29c6658ab39aeeb6d5",
+      "sha256": "f711c42332c43b8df903430c8d9ae92f7a5b94886312954c72999f47e7111195",
       "title": "SQLite database of all IoCs"
     },
     {
-      "bytes": 228484299,
+      "bytes": 228511122,
       "extension": ".json",
       "file": "threat_intel_suricata.json",
       "format": "suricata",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_suricata.json",
       "release_tag": "ioc-data",
-      "sha256": "15150288f785175b41fa7fc8f019a56118f88aede2c80200e9528b55026f8603",
+      "sha256": "c07a28bcf7975bce445eebdbd2fc194f3c900273f9fe280b2f5184ad52cabd11",
       "title": "Suricata EVE JSON events (SIEM export)"
     },
     {
@@ -151,13 +151,13 @@
       "title": "Suricata EVE JSON events (SIEM export)"
     },
     {
-      "bytes": 15863586,
+      "bytes": 15865642,
       "extension": ".lst",
       "file": "threat_intel_suricata_domains.lst",
       "format": "suricata_domains",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_suricata_domains.lst",
       "release_tag": "ioc-data",
-      "sha256": "b5b21566572434a99b5a8d54505b4a118816ff9cc59454b7f5023680246bf2f3",
+      "sha256": "a457b8e7ca8e1f03366c837bc8e18495f10bef1bcb028f0a3b258cce94617907",
       "title": "Suricata domain dataset"
     },
     {
@@ -171,33 +171,33 @@
       "title": "Suricata IP dataset"
     },
     {
-      "bytes": 17886290,
+      "bytes": 17888573,
       "extension": ".zone",
       "file": "threat_intel_technitium.zone",
       "format": "technitium",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_technitium.zone",
       "release_tag": "ioc-data",
-      "sha256": "2b25685acf5b2ac341ab7f6111fe4082bfa2c51f64c4035a98e8325b4f2619a3",
+      "sha256": "00b0469aae8358feabbd97b08386036d36d312a28c0aec80c9a38803af8c2fd0",
       "title": "Technitium DNS server zone file"
     },
     {
-      "bytes": 25716110,
+      "bytes": 25719353,
       "extension": ".conf",
       "file": "threat_intel_unbound.conf",
       "format": "unbound",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_unbound.conf",
       "release_tag": "ioc-data",
-      "sha256": "a4678e62b76fa789f87dd0526f99475c739755ffa2ed3956d30629b206392c2a",
+      "sha256": "a471ee693092411346163ef9b06fbd663ccaf8534ff8f4097eb4a32891347918",
       "title": "Unbound local-zone configuration"
     },
     {
-      "bytes": 110016310,
+      "bytes": 110029251,
       "extension": ".yaml",
       "file": "threat_intel_yaml.yaml",
       "format": "yaml",
       "raw_url": "https://github.com/bayraktarozcan/TC-SGB-API-to-List/releases/download/ioc-data/threat_intel_yaml.yaml",
       "release_tag": "ioc-data",
-      "sha256": "a3cbbafbaac96d17318d3d749abff77a87563ea65ad61baaab80f6bee96da652",
+      "sha256": "b2e207d2940ab4291d426c3f64132188086ff84edad7bfd758ae49af5261ae57",
       "title": "YAML sequence of all IoCs"
     }
   ],
